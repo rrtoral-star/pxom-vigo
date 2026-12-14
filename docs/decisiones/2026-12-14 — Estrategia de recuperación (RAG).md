@@ -46,6 +46,13 @@ Revisión del código v3.1 (mayo 2026) y de lo que funciona en RAG a finales de 
 ### Decisión pendiente que condiciona todo
 - **Revisión PXOM 2025** (ver «PXOM 2025 — revisión descargada»): ¿sustituye a la versión actual o va en paralelo con un campo `version`? Una respuesta normativa tiene que saber qué texto está vigente.
 
+### Decisión (2026-12-14, tras pasarlo por el consejo)
+- **Aparcado hasta el 1 de febrero de 2027.** Cero horas hasta entonces; prioridad a la demo del parseador.
+- **Re-enfoque candidato:** consulta por parcela (Catastro → zona → parámetros → artículos), texto oficial por delante, sin chat libre.
+- **Antes de construir nada:** en Navidad, comentarlo con arquitectos conocidos y ver si les ahorraría tiempo.
+- **El 1 de febrero se decide:** si hay interés real, piloto de 4-6 semanas con banco de casos y criterio de salida; si no, se congela como portfolio.
+- Pendiente esta semana: revisar qué servicios siguen activos y cobrando (Railway, Qdrant Cloud, Supabase, Groq) y pausarlos.
+
 ### Fuentes
 - Qdrant, búsqueda híbrida y Query API: https://qdrant.tech/documentation/search-tuning/hybrid-search/
 - Anthropic, Contextual Retrieval (−49 % de fallos; −67 % con reranking): https://www.anthropic.com/engineering/contextual-retrieval
