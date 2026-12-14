@@ -51,7 +51,7 @@ Revisión del código v3.1 (mayo 2026) y de lo que funciona en RAG a finales de 
 - **Re-enfoque candidato:** consulta por parcela (Catastro → zona → parámetros → artículos), texto oficial por delante, sin chat libre.
 - **Antes de construir nada:** en Navidad, comentarlo con arquitectos conocidos y ver si les ahorraría tiempo.
 - **El 1 de febrero se decide:** si hay interés real, piloto de 4-6 semanas con banco de casos y criterio de salida; si no, se congela como portfolio.
-- Pendiente esta semana: revisar qué servicios siguen activos y cobrando (Railway, Qdrant Cloud, Supabase, Groq) y pausarlos.
+- Coste actual: ninguno (ningún servicio de pago activo, confirmado el 14 dic).
 
 ### Fuentes
 - Qdrant, búsqueda híbrida y Query API: https://qdrant.tech/documentation/search-tuning/hybrid-search/
