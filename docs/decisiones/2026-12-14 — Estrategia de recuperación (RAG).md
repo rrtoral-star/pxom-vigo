@@ -53,10 +53,17 @@ Revisión del código v3.1 (mayo 2026) y de lo que funciona en RAG a finales de 
 - **El 1 de febrero se decide:** si hay interés real, piloto de 4-6 semanas con banco de casos y criterio de salida; si no, se congela como portfolio.
 - Coste actual: ninguno (ningún servicio de pago activo, confirmado el 14 dic).
 
+### Alternativa a probar el 1 de febrero: PageIndex (añadido el 2026-12-23)
+- **Qué es:** RAG sin vectores (VectifyAI/PageIndex, código abierto, también como MCP). Construye un índice en árbol del documento, como un índice de capítulos, y el modelo razona por él hasta la sección buena. Las respuestas citan sección y página.
+- **Por qué encaja aquí:** la normativa es jerárquica (títulos, capítulos, artículos), y esta estrategia ya pide artículos enteros y seguir remisiones.
+- **Pegas:** cada consulta gasta más modelo que una búsqueda vectorial (más lenta y cara). El 98,7 % en FinanceBench es prueba propia del autor. La versión abierta va mejor con PDF de mucho texto. Por defecto usa modelos de OpenAI; habría que ver si funciona bien con Groq.
+- **Cómo decidir:** mismo banco de preguntas para las dos opciones (híbrido BGE-M3 + reranker frente a PageIndex), comparando aciertos, tiempo y coste por consulta. Solo si se retoma el proyecto.
+
 ### Fuentes
 - Qdrant, búsqueda híbrida y Query API: https://qdrant.tech/documentation/search-tuning/hybrid-search/
 - Anthropic, Contextual Retrieval (−49 % de fallos; −67 % con reranking): https://www.anthropic.com/engineering/contextual-retrieval
 - Oracle, recursos Always Free: https://docs.oracle.com/en-us/iaas/Content/FreeTier/resourceref.htm
+- PageIndex: https://github.com/VectifyAI/PageIndex
 - Microsoft Research, GraphRAG Zero: https://www.microsoft.com/en-us/research/story/the-evolution-of-graphrag-advancing-systems-and-evaluation-together/
 
 ---
